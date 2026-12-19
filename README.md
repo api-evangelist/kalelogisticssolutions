@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kalelogisticssolutions is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Kale Logistics Solutions provides digital trade and cargo platforms that connect airports, ports, customs authorities, freight forwarders, shipping lines, airlines, ground handlers, and other logistics stakeholders. Its product suite includes Airport Cargo Community Systems, Port Community Systems, Digital Trade Corridors, a logistics e‑Marketplace, Freezone Management, e‑Commerce Management (AVSYS), Cargo Ground Handling, Customs Clearance, and Freight Forwarding management tools. The platforms aim to digitise workflows, enable real‑time visibility, and automate documentation across the supply chain.
 
-**Areas:** Company
+**Areas:** Airport Cargo Community Systems · Port Community Systems · Digital Trade Corridors · Logistics Marketplace · Freezone Management · E‑commerce Logistics · Customs Clearance · Freight Forwarding
 
 ## Kalelogisticssolutions on APIs.io
 
@@ -86,43 +86,44 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/kalelogisticssolutions)
+- [Website](https://www.kalelogistics.com)
+- [Support](https://support.kalelogistics.com/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 6.2** — minimal · rubric 0.30.0 · scored 2026-12-19
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 0.0 |
+| Developer ergonomics | 4.8 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 22.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
-| Consent Identity | — |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
@@ -132,7 +133,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kalelogisticssolutions/](https://apis.io/providers/kalelogisticssolutions/).
 
